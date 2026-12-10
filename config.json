@@ -32,7 +32,7 @@
       "id": 1793802556,
       "name": "مصدر إخباري",
       "url": "https://aitnews.com/feed/",
-      "last_id": "https://aitnews.com/?p=610415",
+      "last_id": "https://aitnews.com/?p=610441",
       "topics": {
         "-1003924183926": 4060
       }
@@ -50,7 +50,7 @@
       "id": 1793810653,
       "name": "عرّفني",
       "url": "https://3arrafni.com/feed/",
-      "last_id": "https://3arrafni.com/tech-news/windows-11-kb5135566-december-2026-update",
+      "last_id": "https://3arrafni.com/chatgpt-dotmail-email-address-setup",
       "topics": {
         "-1003924183926": 4064
       }
@@ -68,7 +68,7 @@
       "id": 1795064259,
       "name": "OpenAI News",
       "url": "https://openai.com/news/rss.xml",
-      "last_id": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "last_id": "https://openai.com/index/investing-in-san-francisco-housing",
       "topics": {
         "-1003924183926": 4834
       }
@@ -77,7 +77,7 @@
       "id": 1795066065,
       "name": "Google DeepMind News",
       "url": "https://deepmind.google/blog/rss.xml",
-      "last_id": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "last_id": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "topics": {
         "-1003924183926": 4894
       }
@@ -86,7 +86,7 @@
       "id": 1795066112,
       "name": "AppleVis: All Recent Posts",
       "url": "https://www.applevis.com/rss.xml",
-      "last_id": "node/43277",
+      "last_id": "node/43288",
       "topics": {
         "-1003924183926": 4898
       }
